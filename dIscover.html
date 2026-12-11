@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Discover - Reelist</title>
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600;9..144,800&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html"><img src="images/logo.svg" alt="" width="28" height="28" />Reel<span>ist</span></a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="library.html">Library</a></li>
+        <li><a href="discover.html" aria-current="page">Discover</a></li>
+      </ul>
+    </nav>
+    <div id="user-area"></div>
+  </header>
+
+  <main>
+    <p id="notice"></p>
+    <div class="layout">
+      <section id="discover">
+        <h1>Discover</h1>
+        <p>Click a poster to open its wallpaper, rate it, or add it to your watchlist.</p>
+        <div class="toolbar">
+          <input type="search" id="search" placeholder="Filter, or press Enter to search TMDB" aria-label="Search titles" />
+        </div>
+        <div class="grid" id="discover-grid"></div>
+      </section>
+      <aside>
+        <h2>Good to know</h2>
+        <p>Every title you add shows up in your Library, with your own rating.</p>
+        <p>With a TMDB key, press Enter in the search box to find any movie or series.</p>
+      </aside>
+    </div>
+  </main>
+
+</body>
+</html>
