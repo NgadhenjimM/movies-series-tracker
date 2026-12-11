@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Home - Reelist</title>
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600;9..144,800&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html"><img src="images/logo.svg" alt="" width="28" height="28" />Reel<span>ist</span></a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="" aria-current="page">Home</a></li>
+        <li><a href="">Library</a></li>
+        <li><a href="">Discover</a></li>
+        <li><a href="">Login</a></li>
+        <li><a href="">Register</a></li>
+      </ul>
+    </nav>
+    <div id="user-area"></div>
+  </header>
+
+  <main>
+    <p id="notice"></p>
+
+    <section id="slider" aria-label="Featured titles">
+      <div id="slides"></div>
+      <button class="arrow prev" id="prev" aria-label="Previous slide">&lsaquo;</button>
+      <button class="arrow next" id="next" aria-label="Next slide">&rsaquo;</button>
+      <div id="dots"></div>
+    </section>
+
+    <div class="layout">
+      <section id="how">
+        <h1>Track everything you watch</h1>
+        <div class="steps">
+          <article>
+            <h3>1. Discover</h3>
+            <p>Browse movies and series and open any poster to see its wallpaper and description.</p>
+          </article>
+          <article>
+            <h3>2. Organize</h3>
+            <p>Put titles on Plan to watch, Watching or Completed.</p>
+          </article>
+          <article>
+            <h3>3. Rate</h3>
+            <p>Give every title 1 to 5 stars and keep your own list of favorites.</p>
+          </article>
+        </div>
+      </section>
+      <aside>
+        <h2>Your numbers</h2>
+        <dl id="stats">
+          <div><dt>Titles finished</dt><dd id="stat-done">0</dd></div>
+          <div><dt>On your watchlist</dt><dd id="stat-plan">0</dd></div>
+          <div><dt>Average rating</dt><dd id="stat-avg">-</dd></div>
+        </dl>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>
