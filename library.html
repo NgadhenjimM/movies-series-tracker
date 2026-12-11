@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Library - Reelist</title>
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600;9..144,800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" type="text/css" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html"><img src="images/logo.svg" alt="" width="28" height="28" />Reel<span>ist</span></a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="library.html" aria-current="page">Library</a></li>
+        <li><a href="discover.html">Discover</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+      </ul>
+    </nav>
+    <div id="user-area"></div>
+  </header>
+
+  <main>
+    <p id="notice"></p>
+    <div class="layout">
+      <section id="library">
+        <h1>Your library</h1>
+        <div class="toolbar">
+          <div class="tabs">
+            <button class="tab active" data-filter="all">All</button>
+            <button class="tab" data-filter="watching">Watching</button>
+            <button class="tab" data-filter="plan">Plan to watch</button>
+            <button class="tab" data-filter="done">Completed</button>
+          </div>
+          <input type="search" id="search" placeholder="Search your library" aria-label="Search your library" />
+        </div>
+        <div class="grid" id="grid"></div>
+      </section>
+      <aside>
+        <h2>Your ratings</h2>
+        <table>
+          <thead>
+            <tr><th scope="col">Title</th><th scope="col">Type</th><th scope="col">Rating</th></tr>
+          </thead>
+          <tbody id="rated-body"></tbody>
+        </table>
+      </aside>
+    </div>
+  </main>
+
+  <footer>
+    <p>This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/modal.js"></script>
+  <script src="js/library.js"></script>
+</body>
+</html>
