@@ -128,3 +128,44 @@ aside #stats { flex-direction: column; gap: 1rem; margin-top: 0; }
 #dots { position: absolute; bottom: 1rem; right: 1.5rem; z-index: 3; display: flex; gap: .5rem; }
 .dot { width: 10px; height: 10px; border: 0; border-radius: 50%; background: rgba(255,255,255,.35); }
 .dot.active { background: var(--accent); }
+
+.auth { display: flex; justify-content: center; padding-top: 3rem; }
+    .form-card { width: min(480px, 100%); background: var(--surface); border-radius: 22px; padding: 2rem; }
+        .form-card form { display: flex; flex-direction: column; gap: 1rem; margin-top: 1.25rem; }
+        .field { display: flex; flex-direction: column; gap: .35rem; }
+label, legend { color: var(--muted); font-size: .9rem; }
+        input[type="text"], input[type="email"], input[type="password"], select {
+     width: 100%; background: var(--bg); color: var(--text); border: 1px solid rgba(247,240,225,.18);
+  border-radius: 12px; padding: .75rem 1rem; font: inherit;
+}
+    input:focus, select:focus { outline: none; border-color: var(--accent); }
+        .pw-wrap { position: relative; }
+            .pw-wrap input { padding-right: 4.5rem; }
+    .toggle-pw { position: absolute; right: .5rem; top: 50%; transform: translateY(-50%); background: none; border: 0; color: var(--accent); font-size: .85rem; padding: .35rem .6rem; }
+        fieldset { border: 0; }
+         .options { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; margin-top: .4rem; }
+    .options label, .check label { display: flex; align-items: center; gap: .45rem; color: var(--text); }
+        .check { display: flex; align-items: center; gap: .5rem; }
+            .check label { color: var(--text); }    
+            input[type="radio"], input[type="checkbox"] { width: 18px; height: 18px; accent-color: var(--accent); }
+        .form-msg { min-height: 1.4em; font-size: .9rem; color: #ffb3ba; }
+            .form-msg.ok { color: #7fd6a8; }
+        .form-card button[type="submit"] { align-self: flex-start; }
+.switch { margin-top: 1.25rem; color: var(--muted); font-size: .92rem; }
+    .switch a { color: var(--accent); text-decoration: underline; }
+
+@media screen and (max-width: 1024px) {
+  .layout > aside { max-width: none; }
+     .slide { padding: 2rem 3.5rem; }
+}
+@media screen and (max-width: 720px) {
+     nav { order: 3; width: 100%; overflow-x: auto; }
+         #user-area { margin-left: auto; }
+  .card { flex: 0 0 calc(50% - .65rem); }
+    #slider { min-height: 340px; }
+        .slide { padding: 1.5rem 3.25rem 3rem; }
+  .form-card { padding: 1.5rem; }
+    #modal-hero { height: 240px; }
+        #modal-thumb { flex-basis: 72px; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
