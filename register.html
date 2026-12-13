@@ -1,11 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <title>Discover - Reelist</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Register - Reelist</title>
   <link rel="icon" type="image/svg+xml" href="images/logo.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600;9..144,800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header>
@@ -14,32 +17,77 @@
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="library.html">Library</a></li>
-        <li><a href="discover.html" aria-current="page">Discover</a></li>
+        <li><a href="discover.html">Discover</a></li>
         <li><a href="login.html">Login</a></li>
-        <li><a href="register.html">Register</a></li>
+        <li><a href="register.html" aria-current="page">Register</a></li>
       </ul>
     </nav>
     <div id="user-area"></div>
   </header>
 
-  <main>
-    <p id="notice"></p>
-    <div class="layout">
-      <section id="discover">
-        <h1>Discover</h1>
-        <p>Click a poster to open its wallpaper, rate it, or add it to your watchlist.</p>
-        <div class="toolbar">
-          <input type="search" id="search" placeholder="Filter, or press Enter to search TMDB" aria-label="Search titles" />
+  <main class="auth">
+    <section class="form-card">
+      <h1>Create your account</h1>
+      <p>Start your own watchlist in a minute.</p>
+      <form id="register-form" novalidate>
+        <div class="field">
+          <label for="reg-name">Full name</label>
+          <input type="text" id="reg-name" autocomplete="name" maxlength="40" />
         </div>
-        <div class="grid" id="discover-grid"></div>
-      </section>
-      <aside>
-        <h2>Good to know</h2>
-        <p>Every title you add shows up in your Library, with your own rating.</p>
-        <p>With a TMDB key, press Enter in the search box to find any movie or series.</p>
-      </aside>
-    </div>
+        <div class="field">
+          <label for="reg-email">Email</label>
+          <input type="email" id="reg-email" autocomplete="email" placeholder="you@example.com" />
+        </div>
+        <div class="field">
+          <label for="reg-password">Password</label>
+          <div class="pw-wrap">
+            <input type="password" id="reg-password" autocomplete="new-password" placeholder="At least 6 characters" />
+            <button type="button" class="toggle-pw" data-target="reg-password" aria-label="Show password">Show</button>
+          </div>
+        </div>
+        <div class="field">
+          <label for="reg-confirm">Confirm password</label>
+          <div class="pw-wrap">
+            <input type="password" id="reg-confirm" autocomplete="new-password" />
+            <button type="button" class="toggle-pw" data-target="reg-confirm" aria-label="Show password">Show</button>
+          </div>
+        </div>
+        <div class="field">
+          <label for="reg-country">Country</label>
+          <select id="reg-country">
+            <option value="">Choose a country</option>
+            <option value="Albania">Albania</option>
+            <option value="Kosovo">Kosovo</option>
+            <option value="North Macedonia">North Macedonia</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+        <fieldset>
+          <legend>I mostly watch</legend>
+          <div class="options">
+            <label><input type="radio" name="pref" value="Movies" /> Movies</label>
+            <label><input type="radio" name="pref" value="Series" /> Series</label>
+            <label><input type="radio" name="pref" value="Both" /> Both</label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Favorite genres (optional)</legend>
+          <div class="options">
+            <label><input type="checkbox" name="genre" value="Action" /> Action</label>
+            <label><input type="checkbox" name="genre" value="Drama" /> Drama</label>
+            <label><input type="checkbox" name="genre" value="Comedy" /> Comedy</label>
+            <label><input type="checkbox" name="genre" value="Sci-Fi" /> Sci-Fi</label>
+          </div>
+        </fieldset>
+        <div class="check">
+          <input type="checkbox" id="reg-terms" />
+          <label for="reg-terms">I accept the terms of use</label>
+        </div>
+        <p class="form-msg" id="register-msg" role="alert"></p>
+        <button class="btn" type="submit">Create account</button>
+      </form>
+      <p class="switch">Already registered? <a href="login.html">Sign in</a></p>
+    </section>
   </main>
-
 </body>
 </html>
